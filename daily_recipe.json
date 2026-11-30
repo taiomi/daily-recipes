@@ -1,28 +1,34 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-11-30",
     "recipe": {
-        "title": "Saucy Shredded Barbecue Chicken",
-        "readyInMinutes": 480,
-        "servings": 4,
-        "image": "https:\/\/img.spoonacular.com\/recipes\/659316-556x370.jpg",
-        "sourceUrl": "https:\/\/www.foodista.com\/recipe\/NWT5M63V\/saucy-shredded-barbecue-chicken",
-        "instructions": "<ol><li>In a crockpot spray the bottom and side with cooking spray.  Add your chicken and barbecue sauce.  Cook on low for 8-10 hours or on high for 4-5 hours.<\/li><li>During the last hour of cooking, I like to shred the chicken with two forks.  Just pull them apart.  The chicken should shred very easily.<\/li><\/ol>",
-        "summary": "Saucy Shredded Barbecue Chicken is a <b>dairy free<\/b> recipe with 4 servings. This main course has <b>396 calories<\/b>, <b>29g of protein<\/b>, and <b>5g of fat<\/b> per serving. For <b>$1.8 per serving<\/b>, this recipe <b>covers 18%<\/b> of your daily requirements of vitamins and minerals. This recipe from Foodista has 2 fans. Head to the store and pick up barbecue sauce, chicken breasts, hamburger buns, and a few other things to make it today. It will be a hit at your <b>Father's Day<\/b> event. Only a few people really liked this Barbecue dish. From preparation to the plate, this recipe takes roughly <b>8 hours<\/b>. With a spoonacular <b>score of 52%<\/b>, this dish is good. Try <a href=\"https:\/\/spoonacular.com\/recipes\/saucy-shredded-barbecue-chicken-1273135\">Saucy Shredded Barbecue Chicken<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/saucy-shredded-barbecue-chicken-1364609\">Saucy Shredded Barbecue Chicken<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/saucy-shredded-chicken-tacos-video-671991\">Saucy Shredded Chicken Tacos : Video<\/a> for similar recipes.",
-        "cuisines": [
-            "bbq",
-            "Barbecue"
-        ],
+        "title": "Spicy Salad with Kidney Beans, Cheddar, and Nuts",
+        "readyInMinutes": 10,
+        "servings": 1,
+        "image": "https:\/\/img.spoonacular.com\/recipes\/157344-556x370.jpg",
+        "sourceUrl": "http:\/\/spoonacular.com\/-1384191937003",
+        "instructions": "<p>     1. Rinse and drain the kidney beans, cut the sundried tomatoes, and tear the slice of cheese into small pieces.<\/p><p>     2. Put the mixed greens in a bowl and top with kidney beans, sundried tomatoes, cheddar cheese, and nuts.<\/p><p>     3. Mix together the olive oil, balsamic vinegar, and hot sauce in a small bowl. Pour the dressing over the salad.<\/p><p>     Fast, easy, and healthy-- one of my favorite lunches!<\/p>",
+        "summary": "Spicy Salad with Kidney Beans, Cheddar, and Nuts might be just the main course you are searching for. One serving contains <b>719 calories<\/b>, <b>27g of protein<\/b>, and <b>49g of fat<\/b>. This recipe serves 1 and costs $4.58 per serving. It is a good option if you're following a <b>gluten free and lacto ovo vegetarian<\/b> diet. Head to the store and pick up almonds, greens, sundried tomatoes, and a few other things to make it today. From preparation to the plate, this recipe takes about <b>10 minutes<\/b>. It is brought to you by spoonacular user <a href=\"\/profile\/coffeebean\">coffeebean<\/a>. If you like this recipe, take a look at these similar recipes: <a href=\"https:\/\/spoonacular.com\/recipes\/curried-red-kidney-beans-with-paneer-paneer-rajma-593415\">Curried Red Kidney Beans with Paneer (Paneer Rajma)<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/steak-and-kidney-pie-with-port-and-pickled-walnuts-661494\">Steak and Kidney Pie With Port and Pickled Walnuts<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/lamb-and-kidney-hot-pot-157834\">LAMB AND KIDNEY HOT- POT<\/a>.",
+        "cuisines": [],
         "dishTypes": [
+            "side dish",
             "lunch",
             "main course",
+            "salad",
             "main dish",
             "dinner"
         ],
         "ingredients": [
-            "12 oz barbecue sauce \u2013 your favorite",
-            "1 lbs frozen chicken breasts, boneless, skinless",
-            "4 hamburger buns"
+            "15 grams almonds",
+            "1\/2 avocado",
+            "5 ml balsamic vinegar",
+            "1\/4 cup (30 grams) cheddar cheese",
+            "1\/2 cup (113 grams) cooked kidney beans",
+            "150 grams mixed greens",
+            "10 ml olive oil",
+            "15 grams roasted salted cashews",
+            "2-3 sundried tomatoes",
+            "2 dashes (or more if you like it hot!) Tabasco"
         ]
     }
 }
