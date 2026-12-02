@@ -2510,3 +2510,7 @@
 [2026-12-01 17:01:20] Fetching recipe with day of year: 335
 [2026-12-01 17:01:20] Successfully fetched and saved recipe: Pasta casserole with zucchini and chicken
 [2026-12-01 17:01:20] Recipe fetch process completed
+[2026-12-02 22:24:21] Starting recipe fetch process
+[2026-12-02 22:24:21] Fetching recipe with day of year: 336
+[2026-12-02 22:24:21] ERROR: Failed to get API response
+[2026-12-02 22:24:21] Recipe fetch process completed
