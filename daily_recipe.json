@@ -1,34 +1,34 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-06",
     "recipe": {
-        "title": "Avocado, Corn, Tomato and Tortilla Soup",
+        "title": "Baked Polenta With Ricotta Cheese",
         "readyInMinutes": 45,
-        "servings": 2,
-        "image": "https:\/\/img.spoonacular.com\/recipes\/633166-556x370.jpg",
-        "sourceUrl": "https:\/\/www.foodista.com\/recipe\/4N2C27VP\/avocado-corn-tomato-and-tortilla-soup",
-        "instructions": "<ol><li>Put chicken stock in small saucepan and bring to a simmer over medium heat. Season with salt and pepper to taste. Stir in corn and onion and cook 1 minute. Stir in chicken shreds and bring back to boil. Add lime juice and remove from heat.<\/li><li>Divide avocado, tomato and cilantro between 2 soup bowls. Ladle stock over, dividing solids equally. Garnish with tortilla chips and enjoy.<\/li><\/ol>",
-        "summary": "Avocado, Corn, Tomato and Tortilla Soup requires approximately <b>45 minutes<\/b> from start to finish. This recipe serves 2. One serving contains <b>517 calories<\/b>, <b>26g of protein<\/b>, and <b>27g of fat<\/b>. For <b>$3.16 per serving<\/b>, this recipe <b>covers 25%<\/b> of your daily requirements of vitamins and minerals. Only a few people made this recipe, and 5 would say it hit the spot. This recipe from Foodista requires roma tomatoes, pepper, salt, and cilantro leaves. It is a good option if you're following a <b>gluten free and dairy free<\/b> diet. It is perfect for <b>Autumn<\/b>. It works well as a main course. All things considered, we decided this recipe <b>deserves a spoonacular score of 83%<\/b>. This score is awesome. If you like this recipe, you might also like recipes such as <a href=\"https:\/\/spoonacular.com\/recipes\/avocado-corn-dip-with-homemade-tortilla-chips-21777\">Avocado-Corn Dip with Homemade Tortilla Chips<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/spanish-tortilla-with-corn-tomato-and-potato-1321631\">Spanish Tortilla with Corn, Tomato, and Potato<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/spanish-tortilla-with-corn-tomato-and-potato-123035\">Spanish Tortilla with Corn, Tomato, and Potato<\/a>.",
+        "servings": 4,
+        "image": "https:\/\/img.spoonacular.com\/recipes\/633723-556x370.jpg",
+        "sourceUrl": "http:\/\/www.foodista.com\/recipe\/VRP86F5B\/baked-polenta-with-ricotta-cheese",
+        "instructions": "<ol><li>Preheat Oven 350 degrees:<\/li><li>Drizzle olive oil over a baking pan and set aside as you prepare the cornmeal, as directed. For a richer tasting polenta, use chicken broth or bouillon seasoning in the water. Make enough polenta to line the bottom of the baking dish and to top the ricotta layer.<\/li><li>Heat a large frying pan with a drizzle of olive oil. Add the parsley, garlic and marinated peppers. Saut until the garlic is fragrant and the parsley slightly wilted.<\/li><li>In a large bowl combine the ricotta cheese, cinnamon, lemon zest, sea salt, pepper, grated Romano cheese and add the sauted parsley, garlic and peppers. Mix this together well.<\/li><li>Top the first layer of polenta with the salami slices and the provolone slices. Top the salami and provolone with the ricotta mixture and then top the ricotta with another layer of polenta.<\/li><li>Grate more Romano cheese on top of the polenta a dash of sea salt and fresh ground black pepper and bake for about 25 minutes.<\/li><\/ol>",
+        "summary": "Baked Polenta With Ricotta Cheese might be just the main course you are searching for. This gluten free recipe serves 4 and costs <b>$4.38 per serving<\/b>. One serving contains <b>1721 calories<\/b>, <b>77g of protein<\/b>, and <b>76g of fat<\/b>. This recipe is liked by 3 foodies and cooks. It is brought to you by Foodista. If you have romano cheese, sea salt, marinated peppers, and a few other ingredients on hand, you can make it. From preparation to the plate, this recipe takes around <b>45 minutes<\/b>. All things considered, we decided this recipe <b>deserves a spoonacular score of 92%<\/b>. This score is awesome. Similar recipes include <a href=\"https:\/\/spoonacular.com\/recipes\/grilled-polenta-with-a-creamy-lemon-caper-goat-ricotta-cheese-s-30249\">Grilled Polenta With A Creamy Lemon Caper Goat Ricotta Cheese S<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/baked-polenta-with-cheese-and-okra-34658\">Baked Polenta with Cheese and Okra<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/baked-butternut-squash-and-cheese-polenta-1205289\">Baked Butternut Squash-and-Cheese Polenta<\/a>.",
         "cuisines": [],
         "dishTypes": [
-            "soup",
             "lunch",
             "main course",
             "main dish",
             "dinner"
         ],
         "ingredients": [
-            "1 medium Ripe avocado peeled and sliced",
-            "Freshly-ground black pepper to taste",
-            "4 cups Chicken Stock see",
-            "2 tablespoons Whole cilantro leaves",
-            "1\/2 cup Frozen corn kernels",
-            "1 lime, juiced",
-            "1\/2 small Red onion peeled and minced",
-            "2 Roma tomatoes cored, cut chunks",
-            "Salt to taste",
-            "1\/2 cup Shredded cooked chicken",
-            "10 Tortilla chips"
+            "4 dashs Dashes of cinnamon \u2013 not too much, about",
+            "32 ounces sack of corn meal",
+            "1 head of fresh garlic \u2013 chopped",
+            "Dashes of fresh ground black pepper",
+            "1 Zest of lemon",
+            "2 bunchs of fresh parsley \u2013 chopped without stems",
+            "1 cup of marinated peppers- chopped",
+            "1\/4 pound sliced provolone",
+            "32 ounces ricotta cheese",
+            "1 cup of grated Romano cheese",
+            "1\/2 pound of salami",
+            "Dashes of sea salt"
         ]
     }
 }
