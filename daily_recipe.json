@@ -1,15 +1,18 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "recipe": {
-        "title": "Baked Polenta With Ricotta Cheese",
-        "readyInMinutes": 45,
+        "title": "Donkatsu - Korean Breaded Pork Cutlet",
+        "readyInMinutes": 30,
         "servings": 4,
-        "image": "https:\/\/img.spoonacular.com\/recipes\/633723-556x370.jpg",
-        "sourceUrl": "http:\/\/www.foodista.com\/recipe\/VRP86F5B\/baked-polenta-with-ricotta-cheese",
-        "instructions": "<ol><li>Preheat Oven 350 degrees:<\/li><li>Drizzle olive oil over a baking pan and set aside as you prepare the cornmeal, as directed. For a richer tasting polenta, use chicken broth or bouillon seasoning in the water. Make enough polenta to line the bottom of the baking dish and to top the ricotta layer.<\/li><li>Heat a large frying pan with a drizzle of olive oil. Add the parsley, garlic and marinated peppers. Saut until the garlic is fragrant and the parsley slightly wilted.<\/li><li>In a large bowl combine the ricotta cheese, cinnamon, lemon zest, sea salt, pepper, grated Romano cheese and add the sauted parsley, garlic and peppers. Mix this together well.<\/li><li>Top the first layer of polenta with the salami slices and the provolone slices. Top the salami and provolone with the ricotta mixture and then top the ricotta with another layer of polenta.<\/li><li>Grate more Romano cheese on top of the polenta a dash of sea salt and fresh ground black pepper and bake for about 25 minutes.<\/li><\/ol>",
-        "summary": "Baked Polenta With Ricotta Cheese might be just the main course you are searching for. This gluten free recipe serves 4 and costs <b>$4.38 per serving<\/b>. One serving contains <b>1721 calories<\/b>, <b>77g of protein<\/b>, and <b>76g of fat<\/b>. This recipe is liked by 3 foodies and cooks. It is brought to you by Foodista. If you have romano cheese, sea salt, marinated peppers, and a few other ingredients on hand, you can make it. From preparation to the plate, this recipe takes around <b>45 minutes<\/b>. All things considered, we decided this recipe <b>deserves a spoonacular score of 92%<\/b>. This score is awesome. Similar recipes include <a href=\"https:\/\/spoonacular.com\/recipes\/grilled-polenta-with-a-creamy-lemon-caper-goat-ricotta-cheese-s-30249\">Grilled Polenta With A Creamy Lemon Caper Goat Ricotta Cheese S<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/baked-polenta-with-cheese-and-okra-34658\">Baked Polenta with Cheese and Okra<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/baked-butternut-squash-and-cheese-polenta-1205289\">Baked Butternut Squash-and-Cheese Polenta<\/a>.",
-        "cuisines": [],
+        "image": "https:\/\/img.spoonacular.com\/recipes\/641565-556x370.jpg",
+        "sourceUrl": "https:\/\/www.foodista.com\/recipe\/BC6ZTT5G\/donkatsu-korean-breaded-pork-cutlet",
+        "instructions": "<ol><li>Trim off fat from pork chops (usually on the sides), then pound into thin pieces with tenderizer. Season with salt and pepper.<\/li><li>Coat pork with flour, then beaten egg, and lastly panko bread crumbs.<\/li><li>Heat vegetable oil in pan or skillet on medium heat.<\/li><li>Fry until golden brown and cooked through (you can cut to check insides). Usually takes about 8-10 minutes total if fully submerged in oil.<\/li><li>Remove cutlets from the oil and drain on paper towel to remove excess oil and cool.<\/li><li>Drain shredded cabbage well. Cut each cutlet into small pieces and serve on plate with cabbage slaw.<\/li><li>Serve with katsu sauce for dipping and serve with rice.<\/li><\/ol>",
+        "summary": "Donkatsu - Korean Breaded Pork Cutlet is a Korean recipe that serves 4. Watching your figure? This dairy free recipe has <b>557 calories<\/b>, <b>38g of protein<\/b>, and <b>27g of fat<\/b> per serving. For <b>$2.08 per serving<\/b>, this recipe <b>covers 32%<\/b> of your daily requirements of vitamins and minerals. This recipe is liked by 2 foodies and cooks. It works best as a main course, and is done in about <b>30 minutes<\/b>. This recipe from Foodista requires pork chops, carrot, panko bread crumbs, and flour. Taking all factors into account, this recipe <b>earns a spoonacular score of 69%<\/b>, which is solid. If you like this recipe, you might also like recipes such as <a href=\"https:\/\/spoonacular.com\/recipes\/donkatsu-korean-breaded-pork-cutlet-1525683\">Donkatsu - Korean Breaded Pork Cutlet<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/donkatsu-korean-breaded-pork-cutlet-1405557\">Donkatsu - Korean Breaded Pork Cutlet<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/breaded-chicken-cutlet-with-ham-triple-creme-cheese-and-baby-arugula-407470\">Breaded Chicken Cutlet with Ham, Triple Creme Cheese and Baby Arugula<\/a>.",
+        "cuisines": [
+            "Korean",
+            "Asian"
+        ],
         "dishTypes": [
             "lunch",
             "main course",
@@ -17,18 +20,15 @@
             "dinner"
         ],
         "ingredients": [
-            "4 dashs Dashes of cinnamon \u2013 not too much, about",
-            "32 ounces sack of corn meal",
-            "1 head of fresh garlic \u2013 chopped",
-            "Dashes of fresh ground black pepper",
-            "1 Zest of lemon",
-            "2 bunchs of fresh parsley \u2013 chopped without stems",
-            "1 cup of marinated peppers- chopped",
-            "1\/4 pound sliced provolone",
-            "32 ounces ricotta cheese",
-            "1 cup of grated Romano cheese",
-            "1\/2 pound of salami",
-            "Dashes of sea salt"
+            "\u20221\/4 head cabbage, thinly shredded",
+            "\u20221\/2 carrot, grated or shredded",
+            "\u20222 beaten eggs",
+            "\u20221\/2 cup flour",
+            "\u2022katsu sauce",
+            "\u20222 cups panko bread crumbs",
+            "4 boneless pork chops (thin cut)",
+            "\u2022salt and pepper to taste",
+            "\u2022vegetable oil"
         ]
     }
 }
