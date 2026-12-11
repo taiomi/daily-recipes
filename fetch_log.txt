@@ -2542,3 +2542,7 @@
 [2026-12-10 15:03:35] Fetching recipe with day of year: 344
 [2026-12-10 15:03:36] Successfully fetched and saved recipe: Pasta With Salmon Cream Sauce
 [2026-12-10 15:03:36] Recipe fetch process completed
+[2026-12-11 16:05:14] Starting recipe fetch process
+[2026-12-11 16:05:14] Fetching recipe with day of year: 345
+[2026-12-11 16:05:15] ERROR: Failed to get API response
+[2026-12-11 16:05:15] Recipe fetch process completed
