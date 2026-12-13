@@ -1,32 +1,33 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-13",
     "recipe": {
-        "title": "Cheesy Pasta in a Pot",
+        "title": "Baked Teriyaki Chicken Drumsticks",
         "readyInMinutes": 45,
-        "servings": 8,
-        "image": "https:\/\/img.spoonacular.com\/recipes\/637670-556x370.jpg",
-        "sourceUrl": "https:\/\/www.foodista.com\/recipe\/CR2DVH83\/cheesy-pasta-in-a-pot",
-        "instructions": "Preheat oven at 350 degrees.\nCook the ground meat in a little oil in a large pan stirring often. Drain fat.\nAdd onions, garlic, spaghetti sauce, stewed tomatoes, & undrained mushrooms. Mix well.\nSimmer 20 mins or until onions are soft.\nCook pasta according to package directons. Drain & rinse with cold water.\nPour 1\/2 of the shells in deep casserole.\nCover with 1\/2 meat sauce mixture. Top with provolone.\nRepeat & end with mozzarella.\nCover casserole & bake at 350 for 35-40 min.\nRemove cover & continue baking until mozzarella melts & browns slightly, about 5 mins more.\nServe.",
-        "summary": "Cheesy Pastan in a Pot takes roughly <b>45 minutes<\/b> from beginning to end. This main course has <b>491 calories<\/b>, <b>44g of protein<\/b>, and <b>20g of fat<\/b> per serving. This recipe serves 8 and costs $2.7 per serving. 2 people were impressed by this recipe. A mixture of mozzarella, provolone, spaghetti sauce, and a handful of other ingredients are all it takes to make this recipe so flavorful. It is brought to you by Foodista. Taking all factors into account, this recipe <b>earns a spoonacular score of 67%<\/b>, which is pretty good. If you like this recipe, you might also like recipes such as <a href=\"https:\/\/spoonacular.com\/recipes\/cheesy-pasta-in-a-pot-1367351\">Cheesy Pastan in a Pot<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/one-pot-cheesy-taco-pasta-1281529\">One-Pot Cheesy Taco Pasta<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/one-pot-cheesy-taco-pasta-1762365\">One-Pot Cheesy Taco Pasta<\/a>.",
-        "cuisines": [],
+        "servings": 1,
+        "image": "https:\/\/img.spoonacular.com\/recipes\/633841-556x370.jpg",
+        "sourceUrl": "http:\/\/www.foodista.com\/recipe\/P2H7T2SX\/baked-teriyaki-chicken-drumsticks",
+        "instructions": "<ol><li>In a large bowl, mix teriyaki sauce, salt vegetable oil, honey, and ginger.  Add the chicken to the marinade.  Let the chicken marinade for about 4-5 hours.<\/li><li>Preheat oven to 450 degrees.  Add the sliced onions and diced garlic on the baking pan.  Lay the chicken on top of the onions and garlic.  Bake the chicken for 30 minutes turning once until cooked.<\/li><\/ol>",
+        "summary": "The recipe Baked Teriyaki Chicken Drumsticks can be made <b>in about 45 minutes<\/b>. For <b>$4.75 per serving<\/b>, you get a main course that serves 1. Watching your figure? This gluten free and dairy free recipe has <b>1103 calories<\/b>, <b>99g of protein<\/b>, and <b>47g of fat<\/b> per serving. Head to the store and pick up vegetable oil, garlic, onion, and a few other things to make it today. It is a <b>rather expensive<\/b> recipe for fans of Japanese food. It is brought to you by Foodista. This recipe is liked by 2 foodies and cooks. With a spoonacular <b>score of 74%<\/b>, this dish is solid. <a href=\"https:\/\/spoonacular.com\/recipes\/slow-cooker-teriyaki-chicken-drumsticks-834450\">Slow cooker Teriyaki chicken drumsticks<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/slow-cooker-teriyaki-chicken-drumsticks-1282335\">Slow cooker Teriyaki chicken drumsticks<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/gluten-free-instant-pot-teriyaki-chicken-drumsticks-948288\">Gluten Free Instant Pot Teriyaki Chicken Drumsticks<\/a> are very similar to this recipe.",
+        "cuisines": [
+            "Japanese",
+            "Asian"
+        ],
         "dishTypes": [
-            "side dish",
             "lunch",
             "main course",
             "main dish",
             "dinner"
         ],
         "ingredients": [
-            "2 lbs lean ground beef or turkey",
-            "2 onions chopped",
-            "1 garlic clove crushed",
-            "1 14 oz jar spaghetti sauce",
-            "1 lb can stewed tomatoes",
-            "1 can sliced mushrooms",
-            "8 oz shell pasta",
-            "1\/2 lb sliced provolone",
-            "1\/2 lb sliced mozzarella"
+            "6 chicken drumsticks",
+            "2 cloves of garlic diced",
+            "1 tablespoon of shredded ginger",
+            "1 teaspoon of honey",
+            "1 onion, sliced",
+            "Salt, pepper, garlic,",
+            "1 cup of teriyaki sauce",
+            "1 teaspoon of vegetable oil"
         ]
     }
 }
