@@ -1,27 +1,41 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "recipe": {
-        "title": "Chicken Parmayonnaise",
-        "readyInMinutes": 45,
+        "title": "Chicken Noodle Casserole Dish",
+        "readyInMinutes": 35,
         "servings": 6,
-        "image": "https:\/\/img.spoonacular.com\/recipes\/638231-556x370.jpg",
-        "sourceUrl": "https:\/\/www.foodista.com\/recipe\/K6D2PK26\/chicken-parmayonnaise-3-ingredients-for-an-easy-night-in",
-        "instructions": "<ol><li>Oven to 375.<\/li><li>Lightly pound breasts to uniform thickness ( not thin).<\/li><li>Combine ingredients.<\/li><li>Place chicken in baking dish.<\/li><li>Spread mix evenly over chicken.<\/li><li>Bake 25-30 minutes until top starts to brown.<\/li><\/ol>",
-        "summary": "Chicken Parmayonnaise is a main course that serves 6. One portion of this dish contains approximately <b>27g of protein<\/b>, <b>19g of fat<\/b>, and a total of <b>289 calories<\/b>. For <b>$1.29 per serving<\/b>, this recipe <b>covers 15%<\/b> of your daily requirements of vitamins and minerals. Not a lot of people made this recipe, and 2 would say it hit the spot. From preparation to the plate, this recipe takes about <b>45 minutes<\/b>. It is brought to you by Foodista. If you have kosher salt and coarse pepper, herbs, mayonnaise, and a few other ingredients on hand, you can make it. It is a good option if you're following a <b>gluten free<\/b> diet. Taking all factors into account, this recipe <b>earns a spoonacular score of 48%<\/b>, which is solid. <a href=\"https:\/\/spoonacular.com\/recipes\/chicken-parmayonnaise-1189197\">Chicken Parmayonnaise<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/i-aint-chicken-chicken-crispy-roasted-chicken-breasts-with-orange-and-cardamom-1230059\">I Ain't Chicken Chicken: Crispy Roasted Chicken Breasts with Orange and Cardamom<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/i-aint-chicken-chicken-crispy-roasted-chicken-breasts-with-orange-and-cardamom-310658\">I Ain't Chicken Chicken: Crispy Roasted Chicken Breasts with Orange and Cardamom<\/a> are very similar to this recipe.",
+        "image": "https:\/\/img.spoonacular.com\/recipes\/982376-556x370.jpg",
+        "sourceUrl": "https:\/\/www.pinkwhen.com\/chicken-noodle-casserole-dish\/",
+        "instructions": "Preheat oven to 350 degrees\nSautee onion in 2 tbsp olive oil\nWhen onion is soft, add chicken broth\nAdd frozen veggies\nBring to a boil then reduce heat and simmer 2 min\nSlowly whisk in flour\nSlowly whisk in milk\nAdd sour cream, cheeses and chicken\nMix in noodles\nPour into a 13x9 casserole dish coated with butter\nMix rest of parmesan, bread crumbs and butter in a separate bowl\nSprinkle topping on top of casserole\nBake for 25 minutes until top is golden\nEnjoy!",
+        "summary": "Chicken Noodle Casserole Dish requires about <b>35 minutes<\/b> from start to finish. One portion of this dish contains about <b>43g of protein<\/b>, <b>31g of fat<\/b>, and a total of <b>659 calories<\/b>. For <b>$2.5 per serving<\/b>, this recipe <b>covers 31%<\/b> of your daily requirements of vitamins and minerals. This recipe serves 6. This recipe from Pink When requires onion, butter, carrots, and flour. It works well as a reasonably priced main course. It can be enjoyed any time, but it is especially good for <b>Autumn<\/b>. Not a lot of people made this recipe, and 5 would say it hit the spot. With a spoonacular <b>score of 74%<\/b>, this dish is pretty good. Similar recipes are <a href=\"https:\/\/spoonacular.com\/recipes\/chicken-noodle-casserole-dish-1363907\">Chicken Noodle Casserole Dish<\/a>, <a href=\"https:\/\/spoonacular.com\/recipes\/one-dish-quinoa-chicken-parmesan-casserole-612345\">{One Dish} Quinoa Chicken Parmesan Casserole<\/a>, and <a href=\"https:\/\/spoonacular.com\/recipes\/taco-noodle-dish-434757\">Taco Noodle Dish<\/a>.",
         "cuisines": [],
         "dishTypes": [
+            "side dish",
             "lunch",
             "main course",
             "main dish",
             "dinner"
         ],
         "ingredients": [
-            "kosher salt and coarse pepper",
-            "1 teaspoon Italian Herbs",
-            "1\/2 cup mayonnaise",
-            "1\/2 cup Parmesan, grated",
-            "6 boneless skinless chicken breasts"
+            "\u00bd c Italian bread crumbs",
+            "2 tbsp butter",
+            "1 c frozen carrots",
+            "3 c chicken broth",
+            "16 oz egg noodles, cooked",
+            "\u00bd c flour",
+            "1 c frozen corn",
+            "\u00bd tsp garlic powder",
+            "1 tsp Italian seasoning",
+            "2 c milk",
+            "1 c shredded parmesan",
+            "\u2154 c parmesan cheese, shredded",
+            "1 c frozen peas",
+            "Salt and pepper to taste",
+            "1 lb chicken, cooked and shredded",
+            "\u00bd c shredded mozzarella",
+            "1 c sour cream",
+            "1 sweet onion, diced"
         ]
     }
 }
