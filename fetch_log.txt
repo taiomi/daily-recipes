@@ -2566,3 +2566,7 @@
 [2026-12-16 12:05:22] Fetching recipe with day of year: 350
 [2026-12-16 12:05:22] Successfully fetched and saved recipe: Chicken Noodle Casserole Dish
 [2026-12-16 12:05:22] Recipe fetch process completed
+[2026-12-17 06:53:30] Starting recipe fetch process
+[2026-12-17 06:53:30] Fetching recipe with day of year: 351
+[2026-12-17 06:53:31] ERROR: Failed to get API response
+[2026-12-17 06:53:31] Recipe fetch process completed
