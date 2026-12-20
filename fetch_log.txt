@@ -2578,3 +2578,7 @@
 [2026-12-19 05:56:02] Fetching recipe with day of year: 353
 [2026-12-19 05:56:02] Successfully fetched and saved recipe: Salmon Frittata
 [2026-12-19 05:56:02] Recipe fetch process completed
+[2026-12-20 05:54:59] Starting recipe fetch process
+[2026-12-20 05:54:59] Fetching recipe with day of year: 354
+[2026-12-20 05:54:59] ERROR: Failed to get API response
+[2026-12-20 05:54:59] Recipe fetch process completed
