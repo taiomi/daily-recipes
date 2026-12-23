@@ -2590,3 +2590,7 @@
 [2026-12-22 07:19:11] Fetching recipe with day of year: 356
 [2026-12-22 07:19:12] Successfully fetched and saved recipe: Cheese Tortellini With Shrimp In Tomato Cream Sauce
 [2026-12-22 07:19:12] Recipe fetch process completed
+[2026-12-23 06:54:00] Starting recipe fetch process
+[2026-12-23 06:54:00] Fetching recipe with day of year: 357
+[2026-12-23 06:54:00] ERROR: Failed to get API response
+[2026-12-23 06:54:00] Recipe fetch process completed
