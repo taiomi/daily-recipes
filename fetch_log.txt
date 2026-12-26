@@ -2602,3 +2602,7 @@
 [2026-12-25 07:25:45] Fetching recipe with day of year: 359
 [2026-12-25 07:25:45] Successfully fetched and saved recipe: Toasted" Agnolotti (or Ravioli)
 [2026-12-25 07:25:45] Recipe fetch process completed
+[2026-12-26 06:59:15] Starting recipe fetch process
+[2026-12-26 06:59:15] Fetching recipe with day of year: 360
+[2026-12-26 06:59:15] ERROR: Failed to get API response
+[2026-12-26 06:59:15] Recipe fetch process completed
